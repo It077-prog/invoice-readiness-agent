@@ -1,0 +1,18 @@
+Al Noor Office Supplies LLC
+Shop 4, Al Quoz Industrial 3, Dubai, UAE
+TRN: 199999000100003
+Tax Invoice
+No. INV-2026-110
+Date 13/11/2026   Due 13/12/2026
+To: Oasis Learning Centre
+Block C, Muwaileh, Sharjah, UAE
+TRN 199999001600003
+
+Item                  Qty    Price    Amount
+Whiteboard markers    30     4.00     120.00
+
+Subtotal AED 120.00
+VAT 5%         6.00
+TOTAL        126.00
+Balance due  126.00
+Paid by card

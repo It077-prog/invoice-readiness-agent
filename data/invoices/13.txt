@@ -1,0 +1,18 @@
+Al Noor Office Supplies LLC
+Shop 4, Al Quoz Industrial 3, Dubai, UAE
+TRN: 199999000100003
+Tax Invoice
+No. INV-2026-113
+Date 18/11/2026   Due 18/12/2026
+To: GULF PALM TRADING L.L.C
+Office 210, Deira, Dubai, UAE
+TRN 199999001000003
+
+Item              Qty    Price    Amount
+Box files         12     35.00    402.00
+
+Subtotal AED 402.00
+VAT 5%        20.10
+TOTAL        422.10
+Balance due  422.10
+Cash on delivery

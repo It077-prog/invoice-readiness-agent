@@ -1,0 +1,13 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-108      Date: 2026-11-20      Due: 2026-11-02
+Currency: AED      Payment: Cheque (20)
+Bill to: Oasis Learning Centre
+Block C, Muwaileh | City: Sharjah | Emirate: Sharjah | UAE
+TRN 199999001500003 | TIN 1999990015
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Notebook | A5, ruled, 100 pages | 100 | EA | 8.00 | 7.50 | 1 | S | 5 | 750.00 | 37.50 | 787.50
+Sum of lines 750.00 | Total excl. VAT 750.00 | VAT 37.50 | Total incl. VAT 787.50 | Amount due 787.50
+VAT summary: code S, 5%, taxable 750.00, tax 37.50

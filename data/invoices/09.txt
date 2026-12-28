@@ -1,0 +1,13 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-109      Date: 2026-11-12      Due: 2026-12-12
+Currency: AED      Payment: Credit transfer (30)
+Bill to: Falcon Logistics FZE
+Warehouse 7, Jebel Ali | City: Dubai | Emirate: Dubai | UAE
+TRN 199999001300003 | TIN 1999990013
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Paper shredder | Cross cut, 20 litres | 3 | EA | 620.00 | 600.00 | 1 | S | 5 | 1,800.00 | 90.00 | 1,890.00
+Sum of lines 1,800.00 | Total excl. VAT 1,800.00 | VAT 90.00 | Total incl. VAT 1,890.00 | Amount due 1,890.00
+VAT summary: code S, 5%, taxable 1,800.00, tax 90.00

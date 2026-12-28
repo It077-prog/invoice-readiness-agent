@@ -1,0 +1,13 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-102      Date: 2026-11-04      Due: 2026-12-04
+Currency: AED      Payment: Credit transfer (30)
+Bill to: Muscat Office Traders SPC
+Building 41, Ruwi | City: Muscat | Governorate: Muscat | Oman
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Filing cabinet | 4 drawers, grey | 20 | EA | 300.00 | 300.00 | 1 | Z | 0 | 6,000.00 | 0.00 | 6,000.00
+Sum of lines 6,000.00 | Total excl. VAT 6,000.00 | VAT 0.00 | Total incl. VAT 6,000.00 | Amount due 6,000.00
+VAT summary: code Z, 0%, taxable 6,000.00, tax 0.00
+Export of goods outside the GCC implementing states

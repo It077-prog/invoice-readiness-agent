@@ -1,0 +1,15 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-118      Date: 2026-11-24      Due: 2026-12-24
+Currency: AED      Payment: Credit transfer (30)
+Bill to: Gulf Palm Trading LLC
+Office 210, Deira | City: Dubai | Emirate: Dubai | UAE
+TRN 199999001000003 | TIN 1999990010
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Ballpoint pens | Blue, 50 per box | 10 | BOX | 22.00 | 20.00 | 1 | S | 5 | 200.00 | 10.00 | 210.00
+2 | Medical kit | Zero-rated medical equipment | 1 | EA | 100.00 | 100.00 | 1 | Z | 0 | 100.00 | 0.00 | 100.00
+Sum of lines 300.00 | Total excl. VAT 300.00 | VAT 10.00 | Total incl. VAT 310.00 | Paid in advance 200.00 | Amount due 110.00
+VAT summary: code S, 5%, taxable 200.00, tax 10.00
+VAT summary: code Z, 0%, taxable 100.00, tax 0.00

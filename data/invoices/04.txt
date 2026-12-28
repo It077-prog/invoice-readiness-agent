@@ -1,0 +1,13 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-104      Date: 2026-11-06      Due: 2026-12-06
+Currency: AED      Payment: Credit transfer (30)
+Bill to: Marina Bay Dental Clinic
+Level 2, Al Reem Island | City: Abu Dhabi | Emirate: Abu Dhabi | UAE
+TRN 19999900120003 | TIN 1999990012
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Office chair | Mesh back, black | 4 | EA | 450.00 | 400.00 | 1 | S | 5 | 1,600.00 | 80.00 | 1,680.00
+Sum of lines 1,600.00 | Total excl. VAT 1,600.00 | VAT 80.00 | Total incl. VAT 1,680.00 | Amount due 1,680.00
+VAT summary: code S, 5%, taxable 1,600.00, tax 80.00

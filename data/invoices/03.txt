@@ -1,0 +1,17 @@
+Al Noor Office Supplies LLC
+Shop 4, Al Quoz Industrial 3, Dubai, UAE
+TRN: 199999000100003
+Tax Invoice
+No. INV-2026-103
+Date 05/11/2026   Due 05/12/2026
+To: Desert Rose Cafe LLC
+TRN 199999001100003
+
+Item              Qty    Price    Amount
+Receipt rolls     50     5.00     250.00
+
+Subtotal AED 250.00
+VAT 5%        12.50
+TOTAL        262.50
+Balance due  262.50
+Please pay by bank transfer

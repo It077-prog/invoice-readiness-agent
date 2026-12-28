@@ -1,0 +1,13 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-105      Date: 2026-11-09      Due: 2026-12-09
+Currency: AED      Payment: Credit transfer (30)
+Bill to: Marina Bay Dental Clinic
+Level 2, Al Reem Island | City: Abu Dhabi | Emirate: Abu Dhabi | UAE
+TRN 199999-0012-00003 | TIN 1999990012
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Printer toner | Black, high yield | 10 | BOX | 110.00 | 100.00 | 1 | S | 5 | 1,000.00 | 50.00 | 1,050.00
+Sum of lines 1,000.00 | Loyalty discount -50.00 | Total excl. VAT 950.00 | VAT 47.50 | Total incl. VAT 997.50 | Amount due 997.50
+VAT summary: code S, 5%, taxable 950.00, tax 47.50

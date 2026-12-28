@@ -1,0 +1,18 @@
+Al Noor Office Supplies LLC
+Shop 4, Al Quoz Industrial 3, Dubai, UAE
+TRN: 199999000100003
+Tax Invoice
+No. INV-2026-111
+Date 16 Nov 2026   Due 16 Dec 2026
+To: Silver Reef Events LLC
+Office 12, Khalifa Street, Abu Dhabi, UAE
+TRN 199999009900003
+
+Item                  Qty    Price    Amount
+Laminating pouches    8      25.00    200.00
+
+Subtotal AED 200.00
+VAT 5%        10.00
+TOTAL        210.00
+Balance due  210.00
+Please pay by bank transfer

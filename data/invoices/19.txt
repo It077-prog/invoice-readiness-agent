@@ -1,0 +1,13 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-101      Date: 2026-11-25      Due: 2026-12-25
+Currency: AED      Payment: Credit transfer (30)
+Bill to: Pearl Coast Hotel LLC
+12 Corniche Road | City: Ras Al Khaimah | Emirate: Ras Al Khaimah | UAE
+TRN 199999001600003 | TIN 1999990016
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Projector | Full HD, ceiling mount | 2 | EA | 1,500.00 | 1,450.00 | 1 | S | 5 | 2,900.00 | 145.00 | 3,045.00
+Sum of lines 2,900.00 | Total excl. VAT 2,900.00 | VAT 145.00 | Total incl. VAT 3,045.00 | Amount due 3,045.00
+VAT summary: code S, 5%, taxable 2,900.00, tax 145.00

@@ -1,0 +1,13 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-107      Date: 2026-11-11      Due: 2026-12-11
+Currency: AED      Payment: Credit transfer (30)
+Bill to: Gulf Palm Trading LLC
+Office 210, Deira | City: Dubai | Emirate: Dubai | UAE
+TRN 199999001000003 | TIN 1999990010
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Office desk | 160 cm, oak finish | 5 | EA | 800.00 | 800.00 | 1 | S | 5 | 4,000.00 | 200.00 | 4,200.00
+Sum of lines 4,000.00 | Total excl. VAT 4,000.00 | VAT 200.00 | Total incl. VAT 4,300.00 | Amount due 4,300.00
+VAT summary: code S, 5%, taxable 4,000.00, tax 200.00

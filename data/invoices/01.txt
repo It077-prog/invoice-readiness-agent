@@ -1,0 +1,14 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-101      Date: 2026-11-03      Due: 2026-12-03
+Currency: AED      Payment: Credit transfer (30)
+Bill to: Gulf Palm Trading LLC
+Office 210, Deira | City: Dubai | Emirate: Dubai | UAE
+TRN 199999001000003 | TIN 1999990010
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | A4 paper | 80 gsm, 500 sheets | 40 | REAM | 14.00 | 12.50 | 1 | S | 5 | 500.00 | 25.00 | 525.00
+2 | Stapler | Metal, 20 sheets | 10 | EA | 22.00 | 20.00 | 1 | S | 5 | 200.00 | 10.00 | 210.00
+Sum of lines 700.00 | Total excl. VAT 700.00 | VAT 35.00 | Total incl. VAT 735.00 | Amount due 735.00
+VAT summary: code S, 5%, taxable 700.00, tax 35.00

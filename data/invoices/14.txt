@@ -1,0 +1,18 @@
+Al Noor Office Supplies LLC
+Shop 4, Al Quoz Industrial 3, Dubai, UAE
+TRN: 199999000100003
+Tax Invoice
+No. INV-2026-114
+Date 19/11/2026   Due 19/12/2026
+To: Pearl Coast Hotel LLC
+12 Corniche Road, Ras Al Khaimah, UAE
+TRN 199999001600003
+
+Item              Qty    Price    Amount
+Calculators       10     60.00    600.00
+
+Subtotal AED 600.00
+VAT 15%       90.00
+TOTAL        690.00
+Balance due  690.00
+Please pay by bank transfer

@@ -1,0 +1,13 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990777 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-120      Date: 2026-11-26      Due: 2026-12-26
+Currency: AED      Payment: Credit transfer (30)
+Bill to: Pearl Coast Hotel LLC
+12 Corniche Road | City: Ras Al Khaimah | Emirate: Ras Al Khaimah | UAE
+TRN 199999001600003 | TIN 1999990016
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Conference table | 10 seats, walnut | 1 | EA | 3,000.00 | 3,000.00 | 1 | S | 5 | 3,000.00 | 150.00 | 3,150.00
+Sum of lines 3,000.00 | Total excl. VAT 3,000.00 | VAT 150.00 | Total incl. VAT 3,150.00 | Amount due 3,150.00
+VAT summary: code S, 5%, taxable 3,000.00, tax 150.00

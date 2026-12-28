@@ -1,0 +1,19 @@
+Al Noor Office Supplies LLC
+Shop 4, Al Quoz Industrial 3, Dubai, UAE
+TRN: 199999000100003
+Tax Invoice
+فاتورة ضريبية
+No. INV-2026-117
+Date 23/11/2026   Due 23/12/2026
+To / إلى: مركز الواحة للتعليم
+Block C, Muwaileh, Sharjah, UAE
+TRN 199999001500003
+
+Item / الصنف      Qty    Price    Amount
+Desk lamp         5      90.00    450.00
+
+Subtotal AED 450.00
+VAT 5%        22.50
+TOTAL        472.50
+Balance due  472.50
+Please pay by bank transfer

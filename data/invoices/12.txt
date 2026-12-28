@@ -1,0 +1,13 @@
+AL NOOR OFFICE SUPPLIES LLC
+Shop 4, Al Quoz Industrial 3 | City: Dubai | Emirate: Dubai | UAE
+TRN 199999000100003 | TIN 1999990001 | Trade licence (TL) 784512
+TAX INVOICE
+Invoice no: INV-2026-112      Date: 2026-11-17      Due: 2026-12-17
+Currency: USD (1 USD = 3.6725 AED)      Payment: Credit transfer (30)
+Bill to: Pearl Coast Hotel LLC
+12 Corniche Road | City: Ras Al Khaimah | Emirate: Ras Al Khaimah | UAE
+TRN 199999001600003 | TIN 1999990016
+No | Item | Description | Qty | Unit | List price | Net price | Per | VAT code | VAT % | Net amount | VAT AED | Total AED
+1 | Room safe | Digital lock, 20 litres | 10 | EA | 100.00 | 100.00 | 1 | S | 5 | 1,000.00 | 183.63 | 3,856.13
+Sum of lines 1,000.00 | Total excl. VAT 1,000.00 | VAT 50.00 | Total incl. VAT 1,050.00 | Amount due 1,050.00
+VAT summary: code S, 5%, taxable 1,000.00, tax 50.00

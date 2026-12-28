@@ -1,0 +1,18 @@
+Al Noor Office Supplies LLC
+Shop 4, Al Quoz Industrial 3, Dubai, UAE
+TRN: 199999000100003
+Tax Invoice
+No. INV-2026-106
+Date 10/11/2026   Due 10/12/2026
+To: Blue Dune Interiors LLC
+Villa 9, Al Wasl Road, Dubai, UAE
+(TRN to follow)
+
+Item              Qty    Price     Amount
+Whiteboard        6      150.00    900.00
+
+Subtotal AED 900.00
+VAT 5%        45.00
+TOTAL        945.00
+Balance due  945.00
+Please pay by bank transfer
