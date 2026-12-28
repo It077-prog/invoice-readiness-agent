@@ -1,0 +1,25 @@
+{
+  "duplicateNumbers": [["01", "19"]],
+  "invoices": [
+    { "id": "01", "why": "Complete", "status": "ready", "missing": [], "invalid": [], "review": [], "customer": "C01" },
+    { "id": "02", "why": "Export: no UAE TRN needed, provider sets a fixed electronic address", "status": "ready", "missing": [], "invalid": [], "review": [], "customer": null },
+    { "id": "03", "why": "Simple template, no buyer address", "status": "gaps", "missing": [11, 13, 14, 19, 22, 26, 27, 28, 29, 30, 35, 37, 39, 41, 44, 45, 46, 47, 48, 49, 51], "invalid": [], "review": [], "customer": "C02" },
+    { "id": "04", "why": "Buyer TRN has 14 digits", "status": "gaps", "missing": [], "invalid": [24], "review": [], "customer": null },
+    { "id": "05", "why": "TRN printed with dashes, invoice-level discount", "status": "review", "missing": [], "invalid": [], "review": [31], "customer": "C03" },
+    { "id": "06", "why": "Buyer TRN not given", "status": "gaps", "missing": [11, 13, 14, 19, 22, 24, 28, 30, 35, 37, 39, 41, 44, 45, 46, 47, 48, 49, 51], "invalid": [], "review": [], "customer": null },
+    { "id": "07", "why": "Total is 100 too high", "status": "gaps", "missing": [], "invalid": [33], "review": [], "customer": "C01" },
+    { "id": "08", "why": "Due before it was issued", "status": "gaps", "missing": [], "invalid": [6], "review": [], "customer": "C07" },
+    { "id": "09", "why": "Two customers share the TRN", "status": "ready", "missing": [], "invalid": [], "review": [], "customer": null },
+    { "id": "10", "why": "TRN belongs to a different customer", "status": "gaps", "missing": [11, 13, 14, 19, 22, 28, 30, 35, 37, 39, 41, 44, 45, 46, 47, 48, 49, 51], "invalid": [], "review": [], "customer": null },
+    { "id": "11", "why": "New customer", "status": "gaps", "missing": [11, 13, 14, 19, 22, 28, 30, 35, 37, 39, 41, 44, 45, 46, 47, 48, 49, 51], "invalid": [], "review": [], "customer": null },
+    { "id": "12", "why": "US dollars, complete", "status": "ready", "missing": [], "invalid": [], "review": [], "customer": "C08" },
+    { "id": "13", "why": "12 x 35 is 420, not 402", "status": "gaps", "missing": [11, 13, 14, 19, 22, 28, 30, 35, 37, 39, 41, 44, 45, 46, 47, 48, 49, 51], "invalid": [42], "review": [], "customer": "C01" },
+    { "id": "14", "why": "15% is not a UAE VAT rate", "status": "gaps", "missing": [11, 13, 14, 19, 22, 28, 30, 35, 37, 39, 41, 44, 45, 46, 47, 48, 49, 51], "invalid": [38], "review": [], "customer": "C08" },
+    { "id": "15", "why": "Proforma", "status": "review", "missing": [], "invalid": [], "review": [], "customer": null },
+    { "id": "16", "why": "Unreadable scan", "status": "review", "missing": [], "invalid": [], "review": [], "customer": null },
+    { "id": "17", "why": "Buyer name only in Arabic", "status": "gaps", "missing": [11, 13, 14, 19, 22, 28, 30, 35, 37, 39, 41, 44, 45, 46, 47, 48, 49, 51], "invalid": [], "review": [], "customer": null },
+    { "id": "18", "why": "Two VAT rates, part paid", "status": "ready", "missing": [], "invalid": [], "review": [], "customer": "C01" },
+    { "id": "19", "why": "Complete, but reuses the number of invoice 01", "status": "ready", "missing": [], "invalid": [], "review": [], "customer": "C08" },
+    { "id": "20", "why": "Seller TIN differs from TRN, possible Tax Group", "status": "review", "missing": [], "invalid": [], "review": [11], "customer": "C08" }
+  ]
+}
