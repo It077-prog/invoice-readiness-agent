@@ -1,0 +1,11 @@
+[
+  { "id": "C01", "name": "Gulf Palm Trading LLC", "trn": "199999001000003", "address": "Office 210, Deira", "city": "Dubai", "subdivision": "Dubai", "country": "AE" },
+  { "id": "C02", "name": "Desert Rose Cafe LLC", "trn": "199999001100003", "address": null, "city": "Sharjah", "subdivision": null, "country": "AE" },
+  { "id": "C03", "name": "Marina Bay Dental Clinic", "trn": "199999001200003", "address": "Level 2, Al Reem Island", "city": "Abu Dhabi", "subdivision": "Abu Dhabi", "country": "AE" },
+  { "id": "C04", "name": "Falcon Logistics FZE", "trn": "199999001300003", "address": "Warehouse 7, Jebel Ali", "city": "Dubai", "subdivision": "Dubai", "country": "AE" },
+  { "id": "C05", "name": "Falcon Logistics Services LLC", "trn": "199999001300003", "address": "Office 3, Al Garhoud", "city": "Dubai", "subdivision": "Dubai", "country": "AE" },
+  { "id": "C06", "name": "Blue Dune Interiors LLC", "trn": null, "address": "Villa 9, Al Wasl Road", "city": "Dubai", "subdivision": null, "country": "AE" },
+  { "id": "C07", "name": "Oasis Learning Centre", "trn": "199999001500003", "address": "Block C, Muwaileh", "city": "Sharjah", "subdivision": "Sharjah", "country": "AE" },
+  { "id": "C08", "name": "Pearl Coast Hotel LLC", "trn": "199999001600003", "address": "12 Corniche Road", "city": "Ras Al Khaimah", "subdivision": "Ras Al Khaimah", "country": "AE" },
+  { "id": "C09", "name": "Muscat Office Traders SPC", "trn": null, "address": "Building 41, Ruwi", "city": "Muscat", "subdivision": "Muscat", "country": "OM" }
+]
