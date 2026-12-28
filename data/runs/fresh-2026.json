@@ -1,0 +1,3332 @@
+{
+ "fingerprint": "b45c97ae85a5ad88",
+ "reads": [
+  {
+   "ok": false,
+   "id": "fd01",
+   "reason": "The title says \"PROFORMA INVOICE\", so this is not a tax invoice.",
+   "notTaxInvoice": true
+  },
+  {
+   "ok": false,
+   "id": "fd02",
+   "reason": "The title says \"QUOTATION\", so this is not a tax invoice.",
+   "notTaxInvoice": true
+  },
+  {
+   "ok": false,
+   "id": "fd03",
+   "reason": "The title says \"PURCHASE ORDER\", so this is not a tax invoice.",
+   "notTaxInvoice": true
+  },
+  {
+   "ok": false,
+   "id": "fd04",
+   "reason": "The title says \"DELIVERY NOTE\", so this is not a tax invoice.",
+   "notTaxInvoice": true
+  },
+  {
+   "ok": false,
+   "id": "fd05",
+   "reason": "The title says \"TAX CREDIT NOTE\", so this is not a tax invoice.",
+   "notTaxInvoice": true
+  },
+  {
+   "ok": false,
+   "id": "fd06",
+   "reason": "The title says \"STATEMENT OF ACCOUNT\", so this is not a tax invoice.",
+   "notTaxInvoice": true
+  },
+  {
+   "ok": false,
+   "id": "fd07",
+   "reason": "No \"Tax Invoice\" title was found.",
+   "notTaxInvoice": true
+  },
+  {
+   "ok": false,
+   "id": "fd08",
+   "reason": "No \"Tax Invoice\" title was found.",
+   "notTaxInvoice": true
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc01",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/81703",
+     "invoiceDate": "2026-10-04",
+     "currency": "AED",
+     "dueDate": "2026-12-13",
+     "paymentMeans": "10",
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": "1999980001",
+     "sellerRegId": "665201",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": "Dubai",
+     "sellerCountry": "AE",
+     "buyerName": "Najd Office Solutions",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "18 Olaya Street",
+     "buyerCity": "Riyadh",
+     "buyerSubdivision": "Riyadh Province",
+     "buyerCountry": "SA",
+     "sumLines": 111,
+     "totalNet": 111,
+     "totalTax": 3.15,
+     "totalGross": 114.15,
+     "amountDue": 114.15
+    },
+    "tax": [
+     {
+      "taxable": 63,
+      "tax": 3.15,
+      "category": "S",
+      "rate": 5
+     },
+     {
+      "taxable": 48,
+      "tax": 0,
+      "category": "Z",
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Copy paper",
+      "itemDescription": "A3, 90 gsm",
+      "quantity": 2,
+      "unit": "REAM",
+      "grossPrice": 31.5,
+      "netPrice": 31.5,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 63,
+      "vatAed": 3.15,
+      "totalAed": 66.15
+     },
+     {
+      "lineId": "2",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 400,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 12,
+      "baseQuantity": 100,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 48,
+      "vatAed": 0,
+      "totalAed": 48
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 2118,
+    "outputTokens": 1190
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc02",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/81740",
+     "invoiceDate": "2026-11-05",
+     "currency": "USD",
+     "dueDate": "2026-12-14",
+     "paymentMeans": null,
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": null,
+     "sellerRegId": "19999800020000",
+     "sellerRegType": null,
+     "sellerTaxId": "19999800020000",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "Green Oryx Landscaping LLC",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Yard 6, Al Dhait South",
+     "buyerCity": "Ras Al Khaimah",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 22.8,
+     "totalTax": 0,
+     "totalGross": 22.8,
+     "amountDue": 22.8
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": null,
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Cable ties",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 12,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 24,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1844,
+    "outputTokens": 913
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc03",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/81777",
+     "invoiceDate": "2026-10-06",
+     "currency": "AED",
+     "dueDate": "2026-12-15",
+     "paymentMeans": "48",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000300003",
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": "Ajman",
+     "sellerCountry": "AE",
+     "buyerName": "Harbour Light Nursery",
+     "buyerEAddress": null,
+     "buyerTaxId": "199997000300003",
+     "buyerAddress": "Villa 22, Al Majaz 2",
+     "buyerCity": "Sharjah",
+     "buyerSubdivision": "Sharjah",
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 8555.4,
+     "totalTax": 0,
+     "totalGross": 8655.4,
+     "amountDue": 8655.4
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Bookcase",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": 860,
+      "netPrice": 774,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 1548,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Meeting table",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": 2400,
+      "netPrice": 2160,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 6480,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Wood screws",
+      "itemDescription": null,
+      "quantity": 4,
+      "unit": null,
+      "grossPrice": 18,
+      "netPrice": 16.2,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 64.8,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Desk organiser",
+      "itemDescription": null,
+      "quantity": 5,
+      "unit": null,
+      "grossPrice": 65,
+      "netPrice": 58.5,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 292.5,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Copy paper",
+      "itemDescription": null,
+      "quantity": 6,
+      "unit": null,
+      "grossPrice": 31.5,
+      "netPrice": 28.35,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 170.1,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1878,
+    "outputTokens": 1386
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc04",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": null,
+     "invoiceDate": "2026-11-07",
+     "currency": "USD",
+     "dueDate": "2026-12-16",
+     "paymentMeans": "20",
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": "1999980001",
+     "sellerRegId": "665201",
+     "sellerRegType": "TL",
+     "sellerTaxId": null,
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "مكتب بالم كورت للاستشارات",
+     "buyerEAddress": "1999970001",
+     "buyerTaxId": "199997000100003",
+     "buyerAddress": "Office 1204, Business Bay",
+     "buyerCity": "Dubai",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": 4836.15,
+     "totalNet": 4836.15,
+     "totalTax": 241.81,
+     "totalGross": 5077.96,
+     "amountDue": 5077.96
+    },
+    "tax": [
+     {
+      "taxable": 4836.15,
+      "tax": 241.81,
+      "category": "S",
+      "rate": 5
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Meeting table",
+      "itemDescription": "Oval, 8 seats",
+      "quantity": 2,
+      "unit": "EA",
+      "grossPrice": 2400,
+      "netPrice": 2160,
+      "baseQuantity": null,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 4320,
+      "vatAed": 793.26,
+      "totalAed": 16658.46
+     },
+     {
+      "lineId": "2",
+      "itemName": "Wood screws",
+      "itemDescription": "Steel, 4 x 40 mm",
+      "quantity": 400,
+      "unit": "PCE",
+      "grossPrice": 18,
+      "netPrice": 16.2,
+      "baseQuantity": null,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 64.8,
+      "vatAed": 11.9,
+      "totalAed": 249.88
+     },
+     {
+      "lineId": "3",
+      "itemName": "Desk organiser",
+      "itemDescription": "Bamboo, 5 slots",
+      "quantity": 4,
+      "unit": "EA",
+      "grossPrice": 65,
+      "netPrice": 58.5,
+      "baseQuantity": null,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 234,
+      "vatAed": 42.97,
+      "totalAed": 902.34
+     },
+     {
+      "lineId": "4",
+      "itemName": "Copy paper",
+      "itemDescription": "A3, 90 gsm",
+      "quantity": 5,
+      "unit": "REAM",
+      "grossPrice": 31.5,
+      "netPrice": 28.35,
+      "baseQuantity": null,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 141.75,
+      "vatAed": 26.03,
+      "totalAed": 546.61
+     },
+     {
+      "lineId": "5",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 700,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 10.8,
+      "baseQuantity": null,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 75.6,
+      "vatAed": 13.88,
+      "totalAed": 291.52
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 2132,
+    "outputTokens": 1862
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc05",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/81851",
+     "invoiceDate": "2026-10-08",
+     "currency": "USD",
+     "dueDate": null,
+     "paymentMeans": "30",
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000200003",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "حلول نجد المكتبية",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "18 Olaya Street",
+     "buyerCity": "Riyadh",
+     "buyerSubdivision": null,
+     "buyerCountry": "SA",
+     "sumLines": null,
+     "totalNet": 231,
+     "totalTax": 0,
+     "totalGross": 231,
+     "amountDue": 231
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Wood screws",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 18,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 36,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Desk organiser",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 65,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 195,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1794,
+    "outputTokens": 1084
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc06",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/81888",
+     "invoiceDate": "2026-11-09",
+     "currency": "AED",
+     "dueDate": null,
+     "paymentMeans": "30",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": "1999980003",
+     "sellerRegId": "558820",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000300003",
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": "Ajman",
+     "sellerCountry": "AE",
+     "buyerName": "Harbour Light Nursery",
+     "buyerEAddress": "1999970003",
+     "buyerTaxId": null,
+     "buyerAddress": "Villa 22, Al Majaz 2",
+     "buyerCity": "Sharjah",
+     "buyerSubdivision": "Sharjah",
+     "buyerCountry": "AE",
+     "sumLines": 130,
+     "totalNet": 123.5,
+     "totalTax": 0,
+     "totalGross": 123.5,
+     "amountDue": 123.5
+    },
+    "tax": [
+     {
+      "taxable": 123.5,
+      "tax": 0,
+      "category": "Z",
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Desk organiser",
+      "itemDescription": "Bamboo, 5 slots",
+      "quantity": 2,
+      "unit": "EA",
+      "grossPrice": 65,
+      "netPrice": 65,
+      "baseQuantity": 1,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 130,
+      "vatAed": 0,
+      "totalAed": 130
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1855,
+    "outputTokens": 960
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc07",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/81925",
+     "invoiceDate": "2026-10-01",
+     "currency": "USD",
+     "dueDate": "2026-12-19",
+     "paymentMeans": "10",
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "مكتب بالم كورت للاستشارات",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Office 1204, Business Bay",
+     "buyerCity": "Dubai",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 14864.65,
+     "totalTax": 141.43,
+     "totalGross": 15006.08,
+     "amountDue": 15006.08
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 141.43,
+      "category": null,
+      "rate": 5
+     },
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": null,
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Copy paper",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 31.5,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 63,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Cable ties",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 12,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 36,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Bookcase",
+      "itemDescription": null,
+      "quantity": 4,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 860,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 3440,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Meeting table",
+      "itemDescription": null,
+      "quantity": 5,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 2400,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 12000,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Wood screws",
+      "itemDescription": null,
+      "quantity": 6,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 18,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 108,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1889,
+    "outputTokens": 1429
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc08",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": null,
+     "invoiceDate": "2026-11-02",
+     "currency": "AED",
+     "dueDate": "2026-12-20",
+     "paymentMeans": null,
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": "1999980002",
+     "sellerRegId": "710934",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000200003",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": "Abu Dhabi",
+     "sellerCountry": "AE",
+     "buyerName": "Sohar Marine Services",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Building 9, Falaj Al Qabail",
+     "buyerCity": "Sohar",
+     "buyerSubdivision": "North Al Batinah",
+     "buyerCountry": "OM",
+     "sumLines": 2616,
+     "totalNet": 2616,
+     "totalTax": 130.8,
+     "totalGross": 2746.8,
+     "amountDue": 2746.8
+    },
+    "tax": [
+     {
+      "taxable": 2616,
+      "tax": 130.8,
+      "category": "S",
+      "rate": 5
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 300,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 12,
+      "baseQuantity": 100,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 36,
+      "vatAed": 1.8,
+      "totalAed": 37.8
+     },
+     {
+      "lineId": "2",
+      "itemName": "Bookcase",
+      "itemDescription": "White, 5 shelves",
+      "quantity": 3,
+      "unit": "EA",
+      "grossPrice": 860,
+      "netPrice": 860,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 2580,
+      "vatAed": 129,
+      "totalAed": 2709
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1983,
+    "outputTokens": 1061
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc09",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/81999",
+     "invoiceDate": "2026-10-03",
+     "currency": "AED",
+     "dueDate": "2026-12-21",
+     "paymentMeans": "20",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "19999800030000",
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": "Ajman",
+     "sellerCountry": "AE",
+     "buyerName": "Harbour Light Nursery",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Villa 22, Al Majaz 2",
+     "buyerCity": "Sharjah",
+     "buyerSubdivision": "Sharjah",
+     "buyerCountry": "AE",
+     "sumLines": 1720,
+     "totalNet": 1720,
+     "totalTax": 0,
+     "totalGross": 1720,
+     "amountDue": 1720
+    },
+    "tax": [
+     {
+      "taxable": 1720,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Bookcase",
+      "itemDescription": "White, 5 shelves",
+      "quantity": 2,
+      "unit": "EA",
+      "grossPrice": 860,
+      "netPrice": 860,
+      "baseQuantity": 1,
+      "category": "E",
+      "rate": null,
+      "netAmount": 1720,
+      "vatAed": 0,
+      "totalAed": 1720
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1950,
+    "outputTokens": 894
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc10",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82036",
+     "invoiceDate": "2026-11-04",
+     "currency": "USD",
+     "dueDate": "2026-12-22",
+     "paymentMeans": "48",
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": "1999980001",
+     "sellerRegId": "665201",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "Sohar Marine Services",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Building 9, Falaj Al Qabail",
+     "buyerCity": "Sohar",
+     "buyerSubdivision": null,
+     "buyerCountry": "OM",
+     "sumLines": null,
+     "totalNet": 4611.3,
+     "totalTax": 230.57,
+     "totalGross": 4941.87,
+     "amountDue": 4941.87
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 230.57,
+      "category": null,
+      "rate": 5
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Meeting table",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": null,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 4800,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Wood screws",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": null,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 54,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1890,
+    "outputTokens": 1158
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc11",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82073",
+     "invoiceDate": "2026-10-05",
+     "currency": "AED",
+     "dueDate": null,
+     "paymentMeans": "30",
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": "1999980002",
+     "sellerRegId": "710934",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000200003",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "Green Oryx Landscaping LLC",
+     "buyerEAddress": "1999970002",
+     "buyerTaxId": "199997000200003",
+     "buyerAddress": "Yard 6, Al Dhait South",
+     "buyerCity": "Ras Al Khaimah",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 5019.3,
+     "totalTax": 239.49,
+     "totalGross": 5258.79,
+     "amountDue": 5258.79
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 239.49,
+      "category": null,
+      "rate": 5
+     },
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": null,
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Wood screws",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": 18,
+      "netPrice": 16.2,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 32.4,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Desk organiser",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": 65,
+      "netPrice": 58.5,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 175.5,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Copy paper",
+      "itemDescription": null,
+      "quantity": 4,
+      "unit": null,
+      "grossPrice": 31.5,
+      "netPrice": 28.35,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 113.4,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Cable ties",
+      "itemDescription": null,
+      "quantity": 5,
+      "unit": null,
+      "grossPrice": 12,
+      "netPrice": 10.8,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 54,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Bookcase",
+      "itemDescription": null,
+      "quantity": 6,
+      "unit": null,
+      "grossPrice": 860,
+      "netPrice": 774,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 4644,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 2158,
+    "outputTokens": 1316
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc12",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82110",
+     "invoiceDate": "2026-11-06",
+     "currency": "AED",
+     "dueDate": "2026-12-24",
+     "paymentMeans": null,
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": "1999980003",
+     "sellerRegId": null,
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000300003",
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": "Ajman",
+     "sellerCountry": "AE",
+     "buyerName": "حضانة نور المرفأ",
+     "buyerEAddress": "1999970003",
+     "buyerTaxId": null,
+     "buyerAddress": "Villa 22, Al Majaz 2",
+     "buyerCity": "Sharjah",
+     "buyerSubdivision": "Sharjah",
+     "buyerCountry": "AE",
+     "sumLines": 117,
+     "totalNet": 117,
+     "totalTax": 0,
+     "totalGross": 217,
+     "amountDue": 217
+    },
+    "tax": [
+     {
+      "taxable": 117,
+      "tax": 0,
+      "category": "Z",
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Desk organiser",
+      "itemDescription": "Bamboo, 5 slots",
+      "quantity": 2,
+      "unit": "EA",
+      "grossPrice": 65,
+      "netPrice": 58.5,
+      "baseQuantity": 1,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 117,
+      "vatAed": 0,
+      "totalAed": 117
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1923,
+    "outputTokens": 902
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc13",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82147",
+     "invoiceDate": "2026-10-07",
+     "currency": "USD",
+     "dueDate": "2026-12-25",
+     "paymentMeans": "20",
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": "1999980001",
+     "sellerRegId": "665201",
+     "sellerRegType": "TL",
+     "sellerTaxId": "19999800010000",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "Palm Court Legal Consultants",
+     "buyerEAddress": "1999970001",
+     "buyerTaxId": null,
+     "buyerAddress": "Office 1204, Business Bay",
+     "buyerCity": "Dubai",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 89.1,
+     "totalTax": 4.46,
+     "totalGross": 93.56,
+     "amountDue": 93.56
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 4.46,
+      "category": null,
+      "rate": 5
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Copy paper",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": 31.5,
+      "netPrice": 28.35,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 56.7,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Cable ties",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": 12,
+      "netPrice": 10.8,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 32.4,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1808,
+    "outputTokens": 1060
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc14",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82184",
+     "invoiceDate": "2026-08-11",
+     "currency": "USD",
+     "dueDate": "2026-12-26",
+     "paymentMeans": "10",
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "19999800020000",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": "Abu Dhabi",
+     "sellerCountry": "AE",
+     "buyerName": "Green Oryx Landscaping LLC",
+     "buyerEAddress": null,
+     "buyerTaxId": "199997000200003",
+     "buyerAddress": "Yard 6, Al Dhait South",
+     "buyerCity": "Ras Al Khaimah",
+     "buyerSubdivision": "Ras Al Khaimah",
+     "buyerCountry": "AE",
+     "sumLines": 12714,
+     "totalNet": 12714,
+     "totalTax": 501.3,
+     "totalGross": 13215.3,
+     "amountDue": 13215.3
+    },
+    "tax": [
+     {
+      "taxable": 10026,
+      "tax": 501.3,
+      "category": "S",
+      "rate": 5
+     },
+     {
+      "taxable": 2688,
+      "tax": 0,
+      "category": "Z",
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 300,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 12,
+      "baseQuantity": 100,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 36,
+      "vatAed": 6.61,
+      "totalAed": 138.82
+     },
+     {
+      "lineId": "2",
+      "itemName": "Bookcase",
+      "itemDescription": "White, 5 shelves",
+      "quantity": 3,
+      "unit": "EA",
+      "grossPrice": 860,
+      "netPrice": 860,
+      "baseQuantity": 1,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 2580,
+      "vatAed": 0,
+      "totalAed": 9475.05
+     },
+     {
+      "lineId": "3",
+      "itemName": "Meeting table",
+      "itemDescription": "Oval, 8 seats",
+      "quantity": 4,
+      "unit": "EA",
+      "grossPrice": 2400,
+      "netPrice": 2400,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 9600,
+      "vatAed": 1762.8,
+      "totalAed": 37018.8
+     },
+     {
+      "lineId": "4",
+      "itemName": "Wood screws",
+      "itemDescription": "Steel, 4 x 40 mm",
+      "quantity": 600,
+      "unit": "PCE",
+      "grossPrice": 18,
+      "netPrice": 18,
+      "baseQuantity": 100,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 108,
+      "vatAed": 0,
+      "totalAed": 396.63
+     },
+     {
+      "lineId": "5",
+      "itemName": "Desk organiser",
+      "itemDescription": "Bamboo, 5 slots",
+      "quantity": 6,
+      "unit": "EA",
+      "grossPrice": 65,
+      "netPrice": 65,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 390,
+      "vatAed": 71.61,
+      "totalAed": 1503.89
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 2114,
+    "outputTokens": 1780
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc15",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82221",
+     "invoiceDate": "2026-10-09",
+     "currency": "AED",
+     "dueDate": "2026-12-27",
+     "paymentMeans": "48",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": "1999980003",
+     "sellerRegId": "558820",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000300003",
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "حلول نجد المكتبية",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "18 Olaya Street",
+     "buyerCity": "Riyadh",
+     "buyerSubdivision": null,
+     "buyerCountry": "SA",
+     "sumLines": 1720,
+     "totalNet": 1720,
+     "totalTax": 0,
+     "totalGross": 1720,
+     "amountDue": 1720
+    },
+    "tax": [
+     {
+      "taxable": 1720,
+      "tax": 0,
+      "category": "Z",
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Bookcase",
+      "itemDescription": "White, 5 shelves",
+      "quantity": 2,
+      "unit": "EA",
+      "grossPrice": 860,
+      "netPrice": 860,
+      "baseQuantity": null,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 1720,
+      "vatAed": 0,
+      "totalAed": 1720
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1906,
+    "outputTokens": 923
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc16",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82258",
+     "invoiceDate": "2026-11-01",
+     "currency": "AED",
+     "dueDate": "2026-12-10",
+     "paymentMeans": null,
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": "1999980001",
+     "sellerRegId": "665201",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": "Dubai",
+     "sellerCountry": "AE",
+     "buyerName": "Palm Court Legal Consultants",
+     "buyerEAddress": "1999970001",
+     "buyerTaxId": "199997000100003",
+     "buyerAddress": "Office 1204, Business Bay",
+     "buyerCity": "Dubai",
+     "buyerSubdivision": "Dubai",
+     "buyerCountry": "AE",
+     "sumLines": 5373.5,
+     "totalNet": 5104.82,
+     "totalTax": 0,
+     "totalGross": 5104.82,
+     "amountDue": 5104.82
+    },
+    "tax": [
+     {
+      "taxable": 5104.82,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Meeting table",
+      "itemDescription": "Oval, 8 seats",
+      "quantity": 2,
+      "unit": "EA",
+      "grossPrice": 2400,
+      "netPrice": 2400,
+      "baseQuantity": 1,
+      "category": "E",
+      "rate": null,
+      "netAmount": 4800,
+      "vatAed": 0,
+      "totalAed": 4800
+     },
+     {
+      "lineId": "2",
+      "itemName": "Wood screws",
+      "itemDescription": "Steel, 4 x 40 mm",
+      "quantity": 400,
+      "unit": "PCE",
+      "grossPrice": 18,
+      "netPrice": 18,
+      "baseQuantity": 100,
+      "category": "E",
+      "rate": null,
+      "netAmount": 72,
+      "vatAed": 0,
+      "totalAed": 72
+     },
+     {
+      "lineId": "3",
+      "itemName": "Desk organiser",
+      "itemDescription": "Bamboo, 5 slots",
+      "quantity": 4,
+      "unit": "EA",
+      "grossPrice": 65,
+      "netPrice": 65,
+      "baseQuantity": 1,
+      "category": "E",
+      "rate": null,
+      "netAmount": 260,
+      "vatAed": 0,
+      "totalAed": 260
+     },
+     {
+      "lineId": "4",
+      "itemName": "Copy paper",
+      "itemDescription": "A3, 90 gsm",
+      "quantity": 5,
+      "unit": "REAM",
+      "grossPrice": 31.5,
+      "netPrice": 31.5,
+      "baseQuantity": 1,
+      "category": "E",
+      "rate": null,
+      "netAmount": 157.5,
+      "vatAed": 0,
+      "totalAed": 157.5
+     },
+     {
+      "lineId": "5",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 700,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 12,
+      "baseQuantity": 100,
+      "category": "E",
+      "rate": null,
+      "netAmount": 84,
+      "vatAed": 0,
+      "totalAed": 84
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 2273,
+    "outputTokens": 1461
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc17",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": null,
+     "invoiceDate": "2026-10-02",
+     "currency": "USD",
+     "dueDate": "2026-12-11",
+     "paymentMeans": "20",
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000200003",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "حلول نجد المكتبية",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "18 Olaya Street",
+     "buyerCity": "Riyadh",
+     "buyerSubdivision": null,
+     "buyerCountry": "SA",
+     "sumLines": null,
+     "totalNet": 5298.15,
+     "totalTax": 0,
+     "totalGross": 5298.15,
+     "amountDue": 5298.15
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": null,
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Wood screws",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 18,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 36,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Desk organiser",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 65,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 195,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Copy paper",
+      "itemDescription": null,
+      "quantity": 4,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 31.5,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 126,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Cable ties",
+      "itemDescription": null,
+      "quantity": 5,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 12,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 60,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Bookcase",
+      "itemDescription": null,
+      "quantity": 6,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 860,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 5160,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1893,
+    "outputTokens": 1323
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc18",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": null,
+     "invoiceDate": "2026-11-03",
+     "currency": "AED",
+     "dueDate": "2026-12-12",
+     "paymentMeans": "10",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000300003",
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": "Ajman",
+     "sellerCountry": "AE",
+     "buyerName": "Harbour Light Nursery",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Villa 22, Al Majaz 2",
+     "buyerCity": "Sharjah",
+     "buyerSubdivision": "Sharjah",
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 117,
+     "totalTax": 0,
+     "totalGross": 117,
+     "amountDue": 117
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Desk organiser",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": 65,
+      "netPrice": 58.5,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 117,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1836,
+    "outputTokens": 1010
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc19",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82369",
+     "invoiceDate": "2026-10-04",
+     "currency": "USD",
+     "dueDate": "2026-12-13",
+     "paymentMeans": "10",
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": "1999980001",
+     "sellerRegId": "665201",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": "Dubai",
+     "sellerCountry": "AE",
+     "buyerName": "مكتب بالم كورت للاستشارات",
+     "buyerEAddress": "1999970001",
+     "buyerTaxId": null,
+     "buyerAddress": "Office 1204, Business Bay",
+     "buyerCity": "Dubai",
+     "buyerSubdivision": "Dubai",
+     "buyerCountry": "AE",
+     "sumLines": 111,
+     "totalNet": 111,
+     "totalTax": 0,
+     "totalGross": 211,
+     "amountDue": 211
+    },
+    "tax": [
+     {
+      "taxable": 111,
+      "tax": 0,
+      "category": "Z",
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Copy paper",
+      "itemDescription": "A3, 90 gsm",
+      "quantity": 2,
+      "unit": "REAM",
+      "grossPrice": 31.5,
+      "netPrice": 31.5,
+      "baseQuantity": 1,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 63,
+      "vatAed": 0,
+      "totalAed": 231.37
+     },
+     {
+      "lineId": "2",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 400,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 12,
+      "baseQuantity": 100,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 48,
+      "vatAed": 0,
+      "totalAed": 176.28
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 2084,
+    "outputTokens": 1170
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc20",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82406",
+     "invoiceDate": "2026-11-05",
+     "currency": "AED",
+     "dueDate": null,
+     "paymentMeans": "30",
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000200003",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": "Abu Dhabi",
+     "sellerCountry": "AE",
+     "buyerName": "Sohar Marine Services",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Building 9, Falaj Al Qabail",
+     "buyerCity": "Sohar",
+     "buyerSubdivision": "North Al Batinah",
+     "buyerCountry": "OM",
+     "sumLines": 32.4,
+     "totalNet": 32.4,
+     "totalTax": 1.62,
+     "totalGross": 34.02,
+     "amountDue": 34.02
+    },
+    "tax": [
+     {
+      "taxable": 32.4,
+      "tax": 1.62,
+      "category": "S",
+      "rate": 5
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 300,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 10.8,
+      "baseQuantity": null,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 32.4,
+      "vatAed": 1.62,
+      "totalAed": 34.02
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1946,
+    "outputTokens": 870
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc21",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": null,
+     "invoiceDate": "2026-10-06",
+     "currency": "USD",
+     "dueDate": "2026-12-15",
+     "paymentMeans": "48",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": "1999980003",
+     "sellerRegId": "558820",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000300003",
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "حضانة نور المرفأ",
+     "buyerEAddress": "1999970003",
+     "buyerTaxId": "199997000300003",
+     "buyerAddress": "Villa 22, Al Majaz 2",
+     "buyerCity": "Sharjah",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 8474,
+     "totalTax": 63.7,
+     "totalGross": 8537.7,
+     "amountDue": 8537.7
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 63.7,
+      "category": null,
+      "rate": 5
+     },
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": null,
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Bookcase",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 860,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 1720,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Meeting table",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 2400,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 7200,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1881,
+    "outputTokens": 1486
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc22",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82480",
+     "invoiceDate": "2026-11-07",
+     "currency": "USD",
+     "dueDate": "2026-12-16",
+     "paymentMeans": "10",
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "Sohar Marine Services",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Building 9, Falaj Al Qabail",
+     "buyerCity": "Sohar",
+     "buyerSubdivision": null,
+     "buyerCountry": "OM",
+     "sumLines": 4384.8,
+     "totalNet": 4384.8,
+     "totalTax": 219.24,
+     "totalGross": 4604.04,
+     "amountDue": 4604.04
+    },
+    "tax": [
+     {
+      "taxable": 4384.8,
+      "tax": 219.24,
+      "category": "S",
+      "rate": 5
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Meeting table",
+      "itemDescription": "Oval, 8 seats",
+      "quantity": 2,
+      "unit": "EA",
+      "grossPrice": 2400,
+      "netPrice": 2160,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 4320,
+      "vatAed": 793.26,
+      "totalAed": 16658.46
+     },
+     {
+      "lineId": "2",
+      "itemName": "Wood screws",
+      "itemDescription": "Steel, 4 x 40 mm",
+      "quantity": 400,
+      "unit": "PCE",
+      "grossPrice": 18,
+      "netPrice": 16.2,
+      "baseQuantity": 100,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 64.8,
+      "vatAed": 11.9,
+      "totalAed": 249.88
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1887,
+    "outputTokens": 1179
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc23",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82517",
+     "invoiceDate": "2026-10-08",
+     "currency": "AED",
+     "dueDate": "2026-12-17",
+     "paymentMeans": "48",
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": "1999980002",
+     "sellerRegId": "710934",
+     "sellerRegType": "TL",
+     "sellerTaxId": "19999800020000",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": "Abu Dhabi",
+     "sellerCountry": "AE",
+     "buyerName": "المها الخضراء لتنسيق الحدائق",
+     "buyerEAddress": "1999970002",
+     "buyerTaxId": null,
+     "buyerAddress": "Yard 6, Al Dhait South",
+     "buyerCity": "Ras Al Khaimah",
+     "buyerSubdivision": "Ras Al Khaimah",
+     "buyerCountry": "AE",
+     "sumLines": 54,
+     "totalNet": 51.3,
+     "totalTax": 0,
+     "totalGross": 51.3,
+     "amountDue": 51.3
+    },
+    "tax": [
+     {
+      "taxable": 51.3,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Wood screws",
+      "itemDescription": "Steel, 4 x 40 mm",
+      "quantity": 300,
+      "unit": "PCE",
+      "grossPrice": 18,
+      "netPrice": 18,
+      "baseQuantity": 100,
+      "category": "E",
+      "rate": null,
+      "netAmount": 54,
+      "vatAed": 0,
+      "totalAed": 54
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1979,
+    "outputTokens": 1150
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc24",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82554",
+     "invoiceDate": "2026-11-09",
+     "currency": "USD",
+     "dueDate": "2026-12-18",
+     "paymentMeans": "20",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000300003",
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": "Ajman",
+     "sellerCountry": "AE",
+     "buyerName": "Harbour Light Nursery",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Villa 22, Al Majaz 2",
+     "buyerCity": "Sharjah",
+     "buyerSubdivision": "Sharjah",
+     "buyerCountry": "AE",
+     "sumLines": 18984.5,
+     "totalNet": 18035.27,
+     "totalTax": 682.04,
+     "totalGross": 18817.31,
+     "amountDue": 18817.31
+    },
+    "tax": [
+     {
+      "taxable": 13640.77,
+      "tax": 682.04,
+      "category": "S",
+      "rate": 5
+     },
+     {
+      "taxable": 4394.5,
+      "tax": 0,
+      "category": "Z",
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Desk organiser",
+      "itemDescription": "Bamboo, 5 slots",
+      "quantity": 2,
+      "unit": "EA",
+      "grossPrice": 65,
+      "netPrice": 65,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 130,
+      "vatAed": 23.87,
+      "totalAed": 501.3
+     },
+     {
+      "lineId": "2",
+      "itemName": "Copy paper",
+      "itemDescription": "A3, 90 gsm",
+      "quantity": 3,
+      "unit": "REAM",
+      "grossPrice": 31.5,
+      "netPrice": 31.5,
+      "baseQuantity": 1,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 94.5,
+      "vatAed": 0,
+      "totalAed": 347.05
+     },
+     {
+      "lineId": "3",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 500,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 12,
+      "baseQuantity": 100,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 60,
+      "vatAed": 11.02,
+      "totalAed": 231.37
+     },
+     {
+      "lineId": "4",
+      "itemName": "Bookcase",
+      "itemDescription": "White, 5 shelves",
+      "quantity": 5,
+      "unit": "EA",
+      "grossPrice": 860,
+      "netPrice": 860,
+      "baseQuantity": 1,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 4300,
+      "vatAed": 0,
+      "totalAed": 15791.75
+     },
+     {
+      "lineId": "5",
+      "itemName": "Meeting table",
+      "itemDescription": "Oval, 8 seats",
+      "quantity": 6,
+      "unit": "EA",
+      "grossPrice": 2400,
+      "netPrice": 2400,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 14400,
+      "vatAed": 2644.2,
+      "totalAed": 55528.2
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 2312,
+    "outputTokens": 1754
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc25",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82591",
+     "invoiceDate": "2026-10-01",
+     "currency": "USD",
+     "dueDate": "2026-12-19",
+     "paymentMeans": null,
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": "1999980001",
+     "sellerRegId": "665201",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": "Dubai",
+     "sellerCountry": "AE",
+     "buyerName": "حلول نجد المكتبية",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "18 Olaya Street",
+     "buyerCity": "Riyadh",
+     "buyerSubdivision": "Riyadh Province",
+     "buyerCountry": "SA",
+     "sumLines": null,
+     "totalNet": 94.05,
+     "totalTax": 2.9,
+     "totalGross": 96.95,
+     "amountDue": 96.95
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 2.9,
+      "category": null,
+      "rate": 5
+     },
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": null,
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Copy paper",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 31.5,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 63,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Cable ties",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 12,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 36,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1897,
+    "outputTokens": 1033
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc26",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82628",
+     "invoiceDate": "2026-11-02",
+     "currency": "USD",
+     "dueDate": null,
+     "paymentMeans": "48",
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000200003",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "Green Oryx Landscaping LLC",
+     "buyerEAddress": null,
+     "buyerTaxId": "199997000200003",
+     "buyerAddress": "Yard 6, Al Dhait South",
+     "buyerCity": "Ras Al Khaimah",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": 32.4,
+     "totalNet": 32.4,
+     "totalTax": 0,
+     "totalGross": 32.4,
+     "amountDue": 32.4
+    },
+    "tax": [
+     {
+      "taxable": 32.4,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 300,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 10.8,
+      "baseQuantity": 100,
+      "category": "E",
+      "rate": null,
+      "netAmount": 32.4,
+      "vatAed": 0,
+      "totalAed": 118.99
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1818,
+    "outputTokens": 1002
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc27",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82665",
+     "invoiceDate": "2026-10-03",
+     "currency": "USD",
+     "dueDate": "2026-12-21",
+     "paymentMeans": "30",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": null,
+     "sellerRegId": "19999800030000",
+     "sellerRegType": null,
+     "sellerTaxId": null,
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": "Ajman",
+     "sellerCountry": "AE",
+     "buyerName": "Najd Office Solutions",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "18 Olaya Street",
+     "buyerCity": "Riyadh",
+     "buyerSubdivision": "Riyadh Province",
+     "buyerCountry": "SA",
+     "sumLines": null,
+     "totalNet": 8555.4,
+     "totalTax": 89.15,
+     "totalGross": 8644.55,
+     "amountDue": 8644.55
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 89.15,
+      "category": null,
+      "rate": 5
+     },
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": null,
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Bookcase",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": 860,
+      "netPrice": 774,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 1548,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Meeting table",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": 2400,
+      "netPrice": 2160,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 6480,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Wood screws",
+      "itemDescription": null,
+      "quantity": 4,
+      "unit": null,
+      "grossPrice": 18,
+      "netPrice": 16.2,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 64.8,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Desk organiser",
+      "itemDescription": null,
+      "quantity": 5,
+      "unit": null,
+      "grossPrice": 65,
+      "netPrice": 58.5,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 292.5,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Copy paper",
+      "itemDescription": null,
+      "quantity": 6,
+      "unit": null,
+      "grossPrice": 31.5,
+      "netPrice": 28.35,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 170.1,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1966,
+    "outputTokens": 1407
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc28",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82702",
+     "invoiceDate": "2026-11-04",
+     "currency": "USD",
+     "dueDate": null,
+     "paymentMeans": null,
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": "1999980001",
+     "sellerRegId": "665201",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor, Dubai",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "مكتب بالم كورت للاستشارات",
+     "buyerEAddress": "1999970001",
+     "buyerTaxId": "199997000100003",
+     "buyerAddress": "Office 1204, Business Bay, Dubai",
+     "buyerCity": "Dubai",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 4800,
+     "totalTax": 0,
+     "totalGross": 4800,
+     "amountDue": 4800
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Meeting table",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 2400,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 4800,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1833,
+    "outputTokens": 969
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc29",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": null,
+     "invoiceDate": "2026-10-05",
+     "currency": "USD",
+     "dueDate": "2026-12-23",
+     "paymentMeans": "30",
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": "1999980002",
+     "sellerRegId": "710934",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000200003",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": "Abu Dhabi",
+     "sellerCountry": "AE",
+     "buyerName": "حلول نجد المكتبية",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "18 Olaya Street",
+     "buyerCity": "Riyadh",
+     "buyerSubdivision": "Riyadh Province",
+     "buyerCountry": "SA",
+     "sumLines": 5607,
+     "totalNet": 5607,
+     "totalTax": 280.35,
+     "totalGross": 5887.35,
+     "amountDue": 5887.35
+    },
+    "tax": [
+     {
+      "taxable": 5607,
+      "tax": 280.35,
+      "category": "S",
+      "rate": 5
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Wood screws",
+      "itemDescription": "Steel, 4 x 40 mm",
+      "quantity": 300,
+      "unit": "PCE",
+      "grossPrice": 18,
+      "netPrice": 18,
+      "baseQuantity": 100,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 54,
+      "vatAed": 9.92,
+      "totalAed": 208.24
+     },
+     {
+      "lineId": "2",
+      "itemName": "Desk organiser",
+      "itemDescription": "Bamboo, 5 slots",
+      "quantity": 3,
+      "unit": "EA",
+      "grossPrice": 65,
+      "netPrice": 65,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 195,
+      "vatAed": 35.81,
+      "totalAed": 751.95
+     },
+     {
+      "lineId": "3",
+      "itemName": "Copy paper",
+      "itemDescription": "A3, 90 gsm",
+      "quantity": 4,
+      "unit": "REAM",
+      "grossPrice": 31.5,
+      "netPrice": 31.5,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 126,
+      "vatAed": 23.14,
+      "totalAed": 485.87
+     },
+     {
+      "lineId": "4",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 600,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 12,
+      "baseQuantity": 100,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 72,
+      "vatAed": 13.22,
+      "totalAed": 277.64
+     },
+     {
+      "lineId": "5",
+      "itemName": "Bookcase",
+      "itemDescription": "White, 5 shelves",
+      "quantity": 6,
+      "unit": "EA",
+      "grossPrice": 860,
+      "netPrice": 860,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 5160,
+      "vatAed": 947.51,
+      "totalAed": 19897.61
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 2118,
+    "outputTokens": 1941
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc30",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82776",
+     "invoiceDate": "2026-11-06",
+     "currency": "USD",
+     "dueDate": "2026-12-24",
+     "paymentMeans": "20",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000300003",
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": "Ajman",
+     "sellerCountry": "AE",
+     "buyerName": "Harbour Light Nursery",
+     "buyerEAddress": null,
+     "buyerTaxId": "199997000300003",
+     "buyerAddress": "Villa 22, Al Majaz 2",
+     "buyerCity": "Sharjah",
+     "buyerSubdivision": "Sharjah",
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 202.05,
+     "totalTax": 0,
+     "totalGross": 202.05,
+     "amountDue": 202.05
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": null,
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Desk organiser",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": 65,
+      "netPrice": 58.5,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 117,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Copy paper",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": 31.5,
+      "netPrice": 28.35,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 85.05,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1958,
+    "outputTokens": 959
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc31",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82813",
+     "invoiceDate": "2026-10-07",
+     "currency": "AED",
+     "dueDate": "2026-12-25",
+     "paymentMeans": "30",
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": "1999980001",
+     "sellerRegId": "665201",
+     "sellerRegType": "TL",
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "Palm Court Legal Consultants",
+     "buyerEAddress": "1999970001",
+     "buyerTaxId": "199997000100003",
+     "buyerAddress": "Office 1204, Business Bay",
+     "buyerCity": "Dubai",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 14864.65,
+     "totalTax": 0,
+     "totalGross": 14864.65,
+     "amountDue": 14864.65
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Copy paper",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 31.5,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 63,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Cable ties",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 12,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 36,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Bookcase",
+      "itemDescription": null,
+      "quantity": 4,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 860,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 3440,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Meeting table",
+      "itemDescription": null,
+      "quantity": 5,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 2400,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 12000,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Wood screws",
+      "itemDescription": null,
+      "quantity": 6,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 18,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 108,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1849,
+    "outputTokens": 1313
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc32",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82850",
+     "invoiceDate": "2026-11-08",
+     "currency": "USD",
+     "dueDate": "2026-12-26",
+     "paymentMeans": null,
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "19999800020000",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": null,
+     "sellerCountry": "AE",
+     "buyerName": "Green Oryx Landscaping LLC",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Yard 6, Al Dhait South",
+     "buyerCity": "Ras Al Khaimah",
+     "buyerSubdivision": null,
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 2473.8,
+     "totalTax": 0,
+     "totalGross": 2473.8,
+     "amountDue": 2473.8
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": null,
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Cable ties",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 12,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 24,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Bookcase",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 860,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 2580,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1782,
+    "outputTokens": 1077
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc33",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82887",
+     "invoiceDate": "2026-10-09",
+     "currency": "AED",
+     "dueDate": null,
+     "paymentMeans": "20",
+     "sellerName": "Coral Gate Hardware FZE",
+     "sellerEAddress": "1999980003",
+     "sellerRegId": "558820",
+     "sellerRegType": "TL",
+     "sellerTaxId": null,
+     "sellerAddress": "Plot 14, Al Jurf",
+     "sellerCity": "Ajman",
+     "sellerSubdivision": "Ajman",
+     "sellerCountry": "AE",
+     "buyerName": "حضانة نور المرفأ",
+     "buyerEAddress": "1999970003",
+     "buyerTaxId": null,
+     "buyerAddress": "Villa 22, Al Majaz 2",
+     "buyerCity": "Sharjah",
+     "buyerSubdivision": "Sharjah",
+     "buyerCountry": "AE",
+     "sumLines": null,
+     "totalNet": 8920,
+     "totalTax": 0,
+     "totalGross": 8920,
+     "amountDue": 8920
+    },
+    "tax": [
+     {
+      "taxable": null,
+      "tax": 0,
+      "category": "E",
+      "rate": null
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Bookcase",
+      "itemDescription": null,
+      "quantity": 2,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 860,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 1720,
+      "vatAed": null,
+      "totalAed": null
+     },
+     {
+      "lineId": null,
+      "itemName": "Meeting table",
+      "itemDescription": null,
+      "quantity": 3,
+      "unit": null,
+      "grossPrice": null,
+      "netPrice": 2400,
+      "baseQuantity": null,
+      "category": null,
+      "rate": null,
+      "netAmount": 7200,
+      "vatAed": null,
+      "totalAed": null
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1865,
+    "outputTokens": 958
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc34",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82924",
+     "invoiceDate": "2026-11-01",
+     "currency": "USD",
+     "dueDate": "2026-12-10",
+     "paymentMeans": "30",
+     "sellerName": "Sand Harbour Stationery LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000100003",
+     "sellerAddress": "Unit 8, Ras Al Khor",
+     "sellerCity": "Dubai",
+     "sellerSubdivision": "Dubai",
+     "sellerCountry": "AE",
+     "buyerName": "خدمات صحار البحرية",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "Building 9, Falaj Al Qabail",
+     "buyerCity": "Sohar",
+     "buyerSubdivision": "North Al Batinah",
+     "buyerCountry": "OM",
+     "sumLines": 4872,
+     "totalNet": 4872,
+     "totalTax": 243.6,
+     "totalGross": 5215.6,
+     "amountDue": 5215.6
+    },
+    "tax": [
+     {
+      "taxable": 4872,
+      "tax": 243.6,
+      "category": "S",
+      "rate": 5
+     }
+    ],
+    "lines": [
+     {
+      "lineId": null,
+      "itemName": "Meeting table",
+      "itemDescription": "Oval, 8 seats",
+      "quantity": 2,
+      "unit": "EA",
+      "grossPrice": 2400,
+      "netPrice": 2400,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 4800,
+      "vatAed": 881.4,
+      "totalAed": 18509.4
+     },
+     {
+      "lineId": null,
+      "itemName": "Wood screws",
+      "itemDescription": "Steel, 4 x 40 mm",
+      "quantity": 400,
+      "unit": "PCE",
+      "grossPrice": 18,
+      "netPrice": 18,
+      "baseQuantity": 100,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 72,
+      "vatAed": 13.22,
+      "totalAed": 277.64
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 1986,
+    "outputTokens": 1389
+   }
+  },
+  {
+   "ok": true,
+   "source": "ai",
+   "model": "openai/gpt-oss-120b",
+   "invoice": {
+    "id": "fc35",
+    "docType": "tax_invoice",
+    "header": {
+     "invoiceNumber": "SI/82961",
+     "invoiceDate": "2026-10-02",
+     "currency": "USD",
+     "dueDate": null,
+     "paymentMeans": "10",
+     "sellerName": "Blue Falcon Furnishings LLC",
+     "sellerEAddress": null,
+     "sellerRegId": null,
+     "sellerRegType": null,
+     "sellerTaxId": "199998000200003",
+     "sellerAddress": "Warehouse 3, Mussafah M12",
+     "sellerCity": "Abu Dhabi",
+     "sellerSubdivision": "Abu Dhabi",
+     "sellerCountry": "AE",
+     "buyerName": "حلول نجد المكتبية",
+     "buyerEAddress": null,
+     "buyerTaxId": null,
+     "buyerAddress": "18 Olaya Street",
+     "buyerCity": "Riyadh",
+     "buyerSubdivision": "Riyadh Province",
+     "buyerCountry": "SA",
+     "sumLines": 5607,
+     "totalNet": 5607,
+     "totalTax": 267,
+     "totalGross": 5874,
+     "amountDue": 5874
+    },
+    "tax": [
+     {
+      "taxable": 5340,
+      "tax": 267,
+      "category": "S",
+      "rate": 5
+     },
+     {
+      "taxable": 267,
+      "tax": 0,
+      "category": "Z",
+      "rate": 0
+     }
+    ],
+    "lines": [
+     {
+      "lineId": "1",
+      "itemName": "Wood screws",
+      "itemDescription": "Steel, 4 x 40 mm",
+      "quantity": 300,
+      "unit": "PCE",
+      "grossPrice": 18,
+      "netPrice": 18,
+      "baseQuantity": 100,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 54,
+      "vatAed": 9.92,
+      "totalAed": 208.24
+     },
+     {
+      "lineId": "2",
+      "itemName": "Desk organiser",
+      "itemDescription": "Bamboo, 5 slots",
+      "quantity": 3,
+      "unit": "EA",
+      "grossPrice": 65,
+      "netPrice": 65,
+      "baseQuantity": 1,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 195,
+      "vatAed": 0,
+      "totalAed": 716.14
+     },
+     {
+      "lineId": "3",
+      "itemName": "Copy paper",
+      "itemDescription": "A3, 90 gsm",
+      "quantity": 4,
+      "unit": "REAM",
+      "grossPrice": 31.5,
+      "netPrice": 31.5,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 126,
+      "vatAed": 23.14,
+      "totalAed": 485.87
+     },
+     {
+      "lineId": "4",
+      "itemName": "Cable ties",
+      "itemDescription": "Black, 200 mm",
+      "quantity": 600,
+      "unit": "PCE",
+      "grossPrice": 12,
+      "netPrice": 12,
+      "baseQuantity": 100,
+      "category": "Z",
+      "rate": 0,
+      "netAmount": 72,
+      "vatAed": 0,
+      "totalAed": 264.42
+     },
+     {
+      "lineId": "5",
+      "itemName": "Bookcase",
+      "itemDescription": "White, 5 shelves",
+      "quantity": 6,
+      "unit": "EA",
+      "grossPrice": 860,
+      "netPrice": 860,
+      "baseQuantity": 1,
+      "category": "S",
+      "rate": 5,
+      "netAmount": 5160,
+      "vatAed": 947.51,
+      "totalAed": 19897.61
+     }
+    ]
+   },
+   "usage": {
+    "inputTokens": 2138,
+    "outputTokens": 1953
+   }
+  }
+ ]
+}
